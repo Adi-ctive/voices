@@ -1,0 +1,6 @@
+model/
+samples/
+*.wav
+*.mp3
+*.mp4
+__pycache__/
